@@ -1,0 +1,98 @@
+================================================================================
+                    MQT DDSIM TUTORIAL SERIES - INDEX
+================================================================================
+
+PART 1: FUNDAMENTALS
+--------------------
+ 00. Introduction and Setup
+     - What is MQT DDSIM?
+     - Installation & Verification
+     - First Quantum Circuit
+     File: 00_Introduction_and_Setup.ipynb
+
+ 01. Basic Circuit Simulation
+     - QASM Simulator
+     - Quantum Gates (X, H, CNOT)
+     - Bell & GHZ States
+     File: 01_Basic_Circuit_Simulation.ipynb
+
+ 02. Statevector Simulation
+     - Understanding Statevectors
+     - Amplitudes & Probabilities
+     - State Visualization
+     File: 02_Statevector_Simulation.ipynb
+
+PART 2: BUILDING BLOCKS
+-----------------------
+ 03. Quantum Gates Exploration
+     - Pauli & Rotation Gates
+     - Two & Three-Qubit Gates
+     - Gate Matrices
+     File: 03_Quantum_Gates_Exploration.ipynb
+
+ 04. Bell States and Entanglement
+     - All Four Bell States
+     - Quantum Teleportation
+     - Entanglement Explained
+     File: 04_Bell_States_and_Entanglement.ipynb
+
+PART 3: QUANTUM ALGORITHMS
+---------------------------
+ 05. Quantum Algorithms
+     - Deutsch-Jozsa Algorithm
+     - Grover's Search
+     - Quantum Fourier Transform
+     File: 05_Quantum_Algorithms.ipynb
+
+PART 4: ADVANCED SIMULATION
+----------------------------
+ 06. Noise Simulation
+     - Noise Models
+     - Depolarizing & Amplitude Damping
+     - Realistic Quantum Simulation
+     File: 06_Noise_Simulation.ipynb
+
+ 07. Unitary Simulation
+     - Computing Unitary Matrices
+     - Circuit Verification
+     - Unitarity Checks
+     File: 07_Unitary_Simulation.ipynb
+
+ 08. Path Simulation
+     - Path Simulation Framework
+     - Memory-Efficient Simulation
+     - Use Cases
+     File: 08_Path_Simulation.ipynb
+
+ 09. Hybrid Simulation
+     - Hybrid Schrödinger-Feynman
+     - Automatic Optimization
+     - Large-Scale Circuits
+     File: 09_Hybrid_Simulation.ipynb
+
+PART 5: INTEGRATION & BEST PRACTICES
+-------------------------------------
+ 10. Qiskit Primitives
+     - Sampler Primitive
+     - Estimator Primitive
+     - Expectation Values
+     File: 10_Qiskit_Primitives.ipynb
+
+ 11. Advanced Features
+     - Decision Diagrams Deep Dive
+     - Performance Optimization
+     - Best Practices
+     File: 11_Advanced_Features.ipynb
+
+================================================================================
+                           TOTAL: 12 TUTORIALS
+================================================================================
+
+Quick Start:
+1. Activate environment: source venv/bin/activate
+2. Start Jupyter: jupyter notebook
+3. Open 00_Introduction_and_Setup.ipynb
+4. Select kernel: Python (mqt_demo)
+
+For detailed instructions, see: TUTORIALS_README.md
+================================================================================
